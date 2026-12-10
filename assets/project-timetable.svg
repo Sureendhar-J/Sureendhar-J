@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 196" width="100%" role="img" aria-label="Automated Timetable Generator Project Card">
+  <defs>
+    <linearGradient id="p2Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="422" height="194" rx="22" fill="url(#p2Bg)" stroke="#1E293B" stroke-width="1.2" />
+
+  <!-- Title & Status Pill -->
+  <text class="t" x="22" y="38" fill="#F8FAFC" font-size="16.5" font-weight="700" letter-spacing="-0.3">Automated Timetable</text>
+  <rect x="268" y="19" width="134" height="26" rx="13" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45" />
+  <circle cx="284" cy="32" r="3.5" fill="#34D399" />
+  <text class="t" x="295" y="36" fill="#A7F3D0" font-size="11.5" font-weight="600">Completed · 2022</text>
+
+  <!-- Subtitle -->
+  <text class="t" x="22" y="64" fill="#34D399" font-size="12.5" font-weight="500">College Academic Scheduling Web Application</text>
+
+  <!-- Description -->
+  <text class="t" x="22" y="92" fill="#94A3B8" font-size="12.5">Generates clash-free class, faculty, and room timetables</text>
+  <text class="t" x="22" y="110" fill="#94A3B8" font-size="12.5">using constraint-based Core Java scheduling &amp; clean web UI.</text>
+
+  <!-- Tech Pills -->
+  <rect x="22" y="142" width="64" height="26" rx="13" fill="#1E293B" />
+  <text class="t" x="54" y="159" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="500">Java 8</text>
+  <rect x="94" y="142" width="106" height="26" rx="13" fill="#1E293B" />
+  <text class="t" x="147" y="159" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="500">Servlets &amp; JSP</text>
+  <rect x="208" y="142" width="98" height="26" rx="13" fill="#1E293B" />
+  <text class="t" x="257" y="159" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="500">Tomcat 9</text>
+  <rect x="314" y="142" width="88" height="26" rx="13" fill="#1E293B" />
+  <text class="t" x="358" y="159" text-anchor="middle" fill="#34D399" font-size="11.5" font-weight="600">Open Repo →</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 196" width="100%" role="img" aria-label="Amortix Prime Project Card">
+  <defs>
+    <linearGradient id="p1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .dotPulse {
+        transform-origin: 312px 32px;
+        animation: pulseAmber 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      @keyframes pulseAmber {
+        0% { transform: scale(1); opacity: 0.7; }
+        70% { transform: scale(2.0); opacity: 0; }
+        100% { transform: scale(2.0); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="422" height="194" rx="22" fill="url(#p1Bg)" stroke="#1E293B" stroke-width="1.2" />
+
+  <!-- Title & Status Pill -->
+  <text class="t" x="22" y="38" fill="#F8FAFC" font-size="17" font-weight="700" letter-spacing="-0.3">Amortix Prime</text>
+  <rect x="296" y="19" width="106" height="26" rx="13" fill="#451A03" stroke="#F59E0B" stroke-opacity="0.45" />
+  <circle class="dotPulse" cx="312" cy="32" r="4" fill="#FBBF24" />
+  <circle cx="312" cy="32" r="3.5" fill="#F59E0B" />
+  <text class="t" x="323" y="36" fill="#FDE68A" font-size="11.5" font-weight="600">In Progress</text>
+
+  <!-- Subtitle -->
+  <text class="t" x="22" y="64" fill="#38BDF8" font-size="12.5" font-weight="500">Cooperative Credit &amp; Core Ledger Architecture</text>
+
+  <!-- Description -->
+  <text class="t" x="22" y="92" fill="#94A3B8" font-size="12.5">Layered loan &amp; ledger application featuring Spring Security,</text>
+  <text class="t" x="22" y="110" fill="#94A3B8" font-size="12.5">Spring Data JPA queries, DTO mapping, and EMI amortization.</text>
+
+  <!-- Tech Pills -->
+  <rect x="22" y="142" width="96" height="26" rx="13" fill="#1E293B" />
+  <text class="t" x="70" y="159" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="500">Spring Boot 3</text>
+  <rect x="126" y="142" width="106" height="26" rx="13" fill="#1E293B" />
+  <text class="t" x="179" y="159" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="500">Spring Security</text>
+  <rect x="240" y="142" width="66" height="26" rx="13" fill="#1E293B" />
+  <text class="t" x="273" y="159" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="500">MySQL</text>
+  <rect x="314" y="142" width="88" height="26" rx="13" fill="#1E293B" />
+  <text class="t" x="358" y="159" text-anchor="middle" fill="#38BDF8" font-size="11.5" font-weight="600">Open Repo →</text>
+</svg>
