@@ -37,10 +37,10 @@ Java Backend Developer with **1+ year of on-site experience** building and maint
 ### Featured Projects
 
 <p align="center">
-  <a href="https://github.com/sureendhar-j/Amortix-Prime">
+  <a href="https://github.com/Sureendhar-J/Amortix-Prime">
     <img src="./assets/project-amortix.svg" alt="Amortix Prime — In Progress" width="49%" />
   </a>
-  <a href="https://github.com/sureendhar-j/automated-timetable-generator">
+  <a href="https://github.com/Sureendhar-J/automated-timetable-generator">
     <img src="./assets/project-timetable.svg" alt="Automated Timetable Generator — Completed 2022" width="49%" />
   </a>
 </p>
