@@ -66,11 +66,11 @@
     </text>
 
     <!-- Hero Headline -->
-    <text class="t" x="430" y="108" text-anchor="middle" fill="#F5F5F7" font-size="38" font-weight="700" letter-spacing="-1.1">
-      Engineering reliable
+    <text class="t" x="430" y="108" text-anchor="middle" fill="#F5F5F7" font-size="42" font-weight="700" letter-spacing="-1.2">
+      Sureendhar J
     </text>
-    <text class="t" x="430" y="152" text-anchor="middle" fill="url(#titleGrad)" font-size="38" font-weight="700" letter-spacing="-1.1">
-      Java backend systems.
+    <text class="t" x="430" y="152" text-anchor="middle" fill="url(#titleGrad)" font-size="34" font-weight="700" letter-spacing="-0.8">
+      Java Backend Developer
     </text>
 
     <!-- Subtitle -->

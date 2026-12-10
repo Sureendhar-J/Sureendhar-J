@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" alt="Sureendhar J — Engineering reliable Java backend systems" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Sureendhar J — Java Backend Developer" width="100%" />
 </p>
 
 <p align="center">
