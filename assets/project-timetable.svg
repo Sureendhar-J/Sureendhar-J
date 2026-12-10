@@ -28,9 +28,9 @@
   <rect x="22" y="142" width="64" height="26" rx="13" fill="#1E293B" />
   <text class="t" x="54" y="159" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="500">Java 8</text>
   <rect x="94" y="142" width="106" height="26" rx="13" fill="#1E293B" />
-  <text class="t" x="147" y="159" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="500">Servlets &amp; JSP</text>
+  <text class="t" x="147" y="159" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="500">JDK HttpServer</text>
   <rect x="208" y="142" width="98" height="26" rx="13" fill="#1E293B" />
-  <text class="t" x="257" y="159" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="500">Tomcat 9</text>
+  <text class="t" x="257" y="159" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="500">Genetic Algo</text>
   <rect x="314" y="142" width="88" height="26" rx="13" fill="#1E293B" />
   <text class="t" x="358" y="159" text-anchor="middle" fill="#34D399" font-size="11.5" font-weight="600">Open Repo →</text>
 </svg>
