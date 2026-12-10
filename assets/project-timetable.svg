@@ -21,8 +21,8 @@
   <text class="t" x="22" y="64" fill="#34D399" font-size="12.5" font-weight="500">College Academic Scheduling Web Application</text>
 
   <!-- Description -->
-  <text class="t" x="22" y="92" fill="#94A3B8" font-size="12.5">Zero-login Core Java 8 CSV automation: matches expertise,</text>
-  <text class="t" x="22" y="110" fill="#94A3B8" font-size="12.5">skips Notice-Period/HOD staff, and telecasts 0-clash grids.</text>
+  <text class="t" x="22" y="92" fill="#94A3B8" font-size="12.5">Core Java 8 Staff CSV automation: matches expertise,</text>
+  <text class="t" x="22" y="110" fill="#94A3B8" font-size="12.5">shortlists by experience tier, and telecasts 0-clash grids.</text>
 
   <!-- Tech Pills -->
   <rect x="22" y="142" width="64" height="26" rx="13" fill="#1E293B" />
