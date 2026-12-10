@@ -21,8 +21,8 @@
   <text class="t" x="22" y="64" fill="#34D399" font-size="12.5" font-weight="500">College Academic Scheduling Web Application</text>
 
   <!-- Description -->
-  <text class="t" x="22" y="92" fill="#94A3B8" font-size="12.5">HOD &amp; Staff portal with Core Java 8 genetic scheduling,</text>
-  <text class="t" x="22" y="110" fill="#94A3B8" font-size="12.5">curriculum selection, auto-assign, and 0-clash grids.</text>
+  <text class="t" x="22" y="92" fill="#94A3B8" font-size="12.5">HOD portal with Core Java 8 genetic scheduling, curriculum</text>
+  <text class="t" x="22" y="110" fill="#94A3B8" font-size="12.5">catalog, auto-assign, and login-free Telecast links.</text>
 
   <!-- Tech Pills -->
   <rect x="22" y="142" width="64" height="26" rx="13" fill="#1E293B" />
